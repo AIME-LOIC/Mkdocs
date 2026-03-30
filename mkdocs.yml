@@ -1,0 +1,10 @@
+site_name: My Portfolio
+
+theme:
+  name: mkdocs  # The built-in, no-fuss theme
+
+nav:
+  - Welcome: index.md
+  - My Work: projects.md
+  - Contact: contact.md
+
